@@ -1,6 +1,6 @@
 <p align="center">
-<img width="636" height="158" src="https://file.garden/aZzHWhSvfEnxBY3q/Screenshot_20261202_135658_Drive.png">
+${\textsf{\color{#C5C5C5}youre just a dog to me.}}$
 </p>
 <p align="center">
-${\textsf{\color{#C5C5C5}youre just a dog to me.}}$
+<img width="636" height="158" src="https://file.garden/aZzHWhSvfEnxBY3q/Screenshot_20261202_135658_Drive.png">
 </p>
